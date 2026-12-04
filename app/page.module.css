@@ -152,7 +152,7 @@
 
 .contactCard {
   width: 80%;
-  background: linear-gradient(135deg, #c14e15, #e49662);
+  background: var(--orange-gradient-bg);
   color: white;
   border-radius: 16px;
   padding: 2.5rem;
