@@ -10,6 +10,8 @@
   --dark-grey-bg: #505050;
   --light-grey-bg: #ecf0f1;
 
+  --orange-gradient-bg: linear-gradient(135deg, #c14e15, #e49662);
+
   /* --- TEXT COLORS ---------------------------------------- */
   --black-txt: #000;
   --darker-grey-txt: #2c2c2c;
