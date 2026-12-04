@@ -1,10 +1,10 @@
-import Link from "next/link";
 import styles from "./fees.module.css";
+import Link from "next/link";
 
 export default function FeesPage() {
   return (
     <div className={styles.container}>
-      <div id="post-48" className={styles.post}>
+      <div className={styles.post}>
         <h1 className={styles.title}>Honoraires</h1>
 
         <div className={styles.content}>
