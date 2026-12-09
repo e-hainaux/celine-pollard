@@ -104,13 +104,13 @@
 /* Container pour l'image avec effet de fondu */
 .servicesCard > div:first-child {
   position: relative;
-  display: inline-block;
+  width: 100%;
+  max-width: 350px;
+  aspect-ratio: 3 / 4;
+  flex-shrink: 0;
 }
 
 .servicesCard img {
-  width: auto;
-  height: auto;
-  max-width: 100%;
   object-fit: cover;
 }
 
@@ -121,7 +121,7 @@
     position: absolute;
     top: 0;
     right: 0;
-    width: 80px; /* Largeur du fondu */
+    width: 30px; /* Largeur du fondu */
     height: 100%;
     background: linear-gradient(
       to right,
@@ -130,6 +130,15 @@
       rgba(255, 255, 255, 0.8) 100%
     );
     pointer-events: none;
+  }
+}
+
+/* Effet d'arrondis sur la gauche - uniquement sur grand écran */
+
+@media (min-width: 769px) {
+  .servicesCard > div:first-child {
+    border-radius: 8px 0 0 8px;
+    overflow: hidden;
   }
 }
 
@@ -373,11 +382,9 @@
     text-align: center;
     gap: 1rem;
   }
-  .servicesCard img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    object-fit: cover;
+  .servicesCard > div:first-child {
+    width: 75%;
+    min-height: 90%;
   }
   .contactInfo {
     flex-direction: column;

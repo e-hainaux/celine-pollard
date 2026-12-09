@@ -29,6 +29,7 @@ export default function HomePage() {
           <div>
             <Image
               src="/celine-black-totheright.jpg"
+              sizes="(max-width: 700px) 100vw, 50vw"
               fill
               alt="Photographie de Céline Pollard"
             />
