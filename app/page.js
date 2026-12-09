@@ -1,11 +1,11 @@
 import Image from "next/image";
-import { Users, MapPin, Phone, BookOpen, Search, Shield } from "lucide-react";
+import { MapPin, Phone, BookOpen, Search, Shield } from "lucide-react";
 import styles from "./page.module.css";
 
 export default function HomePage() {
   return (
     <div className={styles.main}>
-      {/* Section héro */}
+      {/* Section -------- HERO -------- */}
       <section className={styles.heroSection}>
         <video autoPlay muted loop playsInline>
           <source src="/video/video-test.mp4" type="video/mp4" />
@@ -23,10 +23,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section services */}
+      {/* Section -------- SERVICES -------- */}
       <section className={styles.servicesSection}>
         <div className={styles.servicesCard}>
-          {/* <Users className={styles.icon} size={32} /> */}
           <div>
             <Image
               src="/celine-black-totheright.jpg"
@@ -42,7 +41,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section contact */}
+      {/* Section -------- CONTACT -------- */}
       <section className={styles.contactSection}>
         <div className={styles.contactCard}>
           <h2 className={styles.sectionTitle}>
@@ -61,7 +60,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section expertise */}
+      {/* Section -------- EXPERTISE -------- */}
       <section className={styles.expertiseSection}>
         <div className={styles.expertiseGrid}>
           <div className={styles.expertiseCard}>
@@ -81,7 +80,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section cabinet */}
+      {/* Section -------- CABINET -------- */}
       <section className={styles.cabinetSection}>
         <div className={styles.cabinetCard}>
           <div className={styles.cabinetContent}>
@@ -112,7 +111,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section objectif */}
+      {/* Section -------- OBJECTIF -------- */}
       <section className={styles.objectiveSection}>
         <div className={styles.objectiveCard}>
           <Shield className={styles.icon} size={32} />

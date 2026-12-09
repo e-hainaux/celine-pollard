@@ -6,7 +6,16 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <p className={styles.text}>
-        &copy; {new Date().getFullYear()} ehweb.fr - Tous droits réservés.
+        &copy; {new Date().getFullYear()}{" "}
+        <a
+          className={styles.link}
+          href="https://www.ehweb.fr"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          EH WEB
+        </a>{" "}
+        - Tous droits réservés.
       </p>
       <p className={styles.text}>
         <Link className={styles.link} href="/legal">

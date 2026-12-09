@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Site officiel du cabinet de Maître Céline Pollard - SELARL Debarbieux Pollard - Cabinet d'avocat situé 12 boulevard Vauban 62000 Arras.",
 
-  // metadataBase: new URL("https://www.ton-domaine.fr"),
+  // metadataBase: new URL("https://www.celine-pollard.fr"),
 
   //     robots: {
   //   index: true,
