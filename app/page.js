@@ -1,4 +1,5 @@
 import Image from "next/image";
+import HeroVideo from "../components/HeroVideo.js";
 import { MapPin, Phone, BookOpen, Search, Shield } from "lucide-react";
 import styles from "./page.module.css";
 
@@ -7,9 +8,7 @@ export default function HomePage() {
     <div className={styles.main}>
       {/* Section -------- HERO -------- */}
       <section className={styles.heroSection}>
-        <video autoPlay muted loop playsInline>
-          <source src="/video/video-test.mp4" type="video/mp4" />
-        </video>
+        <HeroVideo />
         <div className={styles.heroContent}>
           <h1 className={styles.title}>
             L'expérience et les compétences
